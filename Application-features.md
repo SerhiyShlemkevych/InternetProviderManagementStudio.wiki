@@ -1,4 +1,3 @@
-# Application features
 * Create user account.
 * Register home.
 * Create tariff

@@ -30,7 +30,11 @@ Step 8. Run 3 three files (located inside Ipms.Database project) in this specifi
 
 ![](http://s30.postimg.org/knocn16xd/image.jpg)
 
-Step 9. Now you can run Ipms.UI project. For authentication 3 test users are provided (see below this manual).
+Step 9. Set IPMS.UI as StartUp project.
+
+![](http://i042.radikal.ru/1603/df/94ea5928218d.jpg)
+
+Step 10. Now you can run Ipms.UI project. For authentication 3 test users are provided (see below this manual).
 
 ## Authentication data
 **Login**           **Password**

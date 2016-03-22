@@ -4,7 +4,7 @@
 
 ## Istallation steps
 1. Clone this repository into desired folder. [// how to clone repository](https://help.github.com/articles/cloning-a-repository/)
-2. Create database on your server and name it **InternetProviderManagementStudio**.
+2. Create database on your server and name it **InternetProviderManagementStudio**. [//how to create database](https://msdn.microsoft.com/en-us/library/ms186312(v=sql.110).aspx)
 3. Open InternetProviderManagementStudio solution in Visual Studio (file is located inside clonned repository folder).
 4. Open properties for Ipms.Database project.
 5. Set up connection to your newly-created database _(step #2)_.

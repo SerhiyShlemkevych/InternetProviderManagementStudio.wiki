@@ -6,7 +6,8 @@
 
 **Result.** Got Internet provider theme.
 
-**Situation. New project, team solo, theme Internet provider manahement studio.
+
+**Situation.** New project, team solo, theme Internet provider manahement studio.
 
 **Task.** Model data-base.
 
@@ -15,3 +16,13 @@
 **Result.** create.sql script, DAtabase diagram.
 
 **Situation**. 
+
+**Situation.**  There is a project, database. Whats next?
+
+**Task.** Choose Framework for client application. 
+
+**Action.** Native .net frameworks were considered. 
+
+**Result.** WPF were chosen.
+
+

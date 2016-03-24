@@ -5,7 +5,7 @@
 
 
 **Situation.** New project, team solo, theme Internet provider manahement studio.
-**Task.** CReate database model.
+**Task.** Create database model.
 **Action.** Create database mock-up. Then created create.sql script. Then database diagram.
 **Result.** create.sql script, database diagram.
 

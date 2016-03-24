@@ -7,7 +7,7 @@
 **Situation.** New project, team solo, theme Internet provider manahement studio.
 **Task.** Model data-base.
 **Action.** Create database mock-up. Then created create.sql script. Then database diagram.
-**Result.** create.sql script, DAtabase diagram.
+**Result.** create.sql script, database diagram.
 
 
 **Situation.**  There is a project, database. Whats next?
@@ -15,9 +15,16 @@
 **Action.** Native .net frameworks were considered. 
 **Result.** WPF were chosen.
 
+
 **Situation.** Project almost done. But user can enter anything inside any textbox.
 **Task.** Implement validation of user`s input.
 **Action.** Created validation rules. To notiview views about errors viewmodels implemented INotifyDataError interface.
 **Result.** Inplemented client validation of user`s input.
+
+
+**Situation.** Project done. But customer wants a UML class diagram.
+**Task.** Create UML class diagram.
+**Action.** Firstly i looked for a tood that allow generation diadrams from source code. Then i generated diagram and moved all classes to make diaram readable.
+**Result** Created a UML class diagram.
  
 
